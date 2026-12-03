@@ -1,0 +1,37 @@
+{
+ "atualizado": "03/12/2026 15:32",
+ "itens": {
+  "VAC-01": {
+   "a": "Fábrica",
+   "c": "VAC-01",
+   "n": "Máquina de vácuo (embaladora)",
+   "s": "Expedição / Embalagem",
+   "m": "MULTIVAC",
+   "pv": "a cada 6 meses · nunca lançada"
+  },
+  "VAC-02": {
+   "a": "Fábrica",
+   "c": "VAC-02",
+   "n": "Máquina de vácuo (embaladora)",
+   "s": "Expedição / Embalagem",
+   "m": "MULTIVAC",
+   "pv": "a cada 6 meses · nunca lançada"
+  },
+  "VAC-03": {
+   "a": "Fábrica",
+   "c": "VAC-03",
+   "n": "Máquina de vácuo (embaladora)",
+   "s": "Expedição / Embalagem",
+   "m": "MULTIVAC",
+   "pv": "a cada 6 meses · nunca lançada"
+  },
+  "VAC-04": {
+   "a": "Fábrica",
+   "c": "VAC-04",
+   "n": "Máquina de vácuo (embaladora)",
+   "s": "Expedição / Embalagem",
+   "m": "MULTIVAC",
+   "pv": "a cada 6 meses · nunca lançada"
+  }
+ }
+}
