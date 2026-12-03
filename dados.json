@@ -1,37 +1,41 @@
 {
- "atualizado": "03/12/2026 15:32",
+ "atualizado": "03/12/2026 17:43",
  "itens": {
   "VAC-01": {
    "a": "Fábrica",
    "c": "VAC-01",
-   "n": "Máquina de vácuo (embaladora)",
+   "n": "Máquina de vácuo",
    "s": "Expedição / Embalagem",
-   "m": "MULTIVAC",
-   "pv": "a cada 6 meses · nunca lançada"
+   "m": "Multivac Baseline P360",
+   "r": "254233",
+   "e": "Bom"
   },
   "VAC-02": {
    "a": "Fábrica",
    "c": "VAC-02",
-   "n": "Máquina de vácuo (embaladora)",
+   "n": "Máquina de vácuo",
    "s": "Expedição / Embalagem",
-   "m": "MULTIVAC",
-   "pv": "a cada 6 meses · nunca lançada"
+   "m": "Multivac Baseline P360",
+   "r": "317683",
+   "e": "Bom"
   },
   "VAC-03": {
    "a": "Fábrica",
    "c": "VAC-03",
-   "n": "Máquina de vácuo (embaladora)",
+   "n": "Máquina de vácuo",
    "s": "Expedição / Embalagem",
-   "m": "MULTIVAC",
-   "pv": "a cada 6 meses · nunca lançada"
+   "m": "Multivac Baseline P360",
+   "r": "245668",
+   "e": "Bom"
   },
   "VAC-04": {
    "a": "Fábrica",
    "c": "VAC-04",
-   "n": "Máquina de vácuo (embaladora)",
+   "n": "Máquina de vácuo",
    "s": "Expedição / Embalagem",
-   "m": "MULTIVAC",
-   "pv": "a cada 6 meses · nunca lançada"
+   "m": "Multivac P605",
+   "r": "255739",
+   "e": "Bom"
   }
  }
 }
