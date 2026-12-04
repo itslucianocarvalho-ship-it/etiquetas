@@ -18,7 +18,7 @@ var cod="",reserva=null,i=h.indexOf(".");if(i>0){cod=h.slice(0,i);reserva=dec(h.
 if(reserva&&!cod)cod=reserva.c||"";cod=String(cod).toUpperCase().replace(/[^A-Z0-9-]/g,"");
 function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e;}
 function show(d,nota){m.innerHTML="";if(d.a)m.appendChild(el("span","pill",d.a));m.appendChild(el("h1",null,d.c||""));m.appendChild(el("div","n",d.n||""));
-var c=el("div","card");[["Local","s"],["Marca / modelo","m"],["Nº de série","r"],["Responsável","p"],["Estado","e"],["Situação","st"],["Compra","b"],["Garantia até","g"],["Preventiva","pv"],["Calibração","cl"],["Último serviço","u"]].forEach(function(f){if(!d[f[1]])return;var r=el("div","r");r.appendChild(el("span",null,f[0]));r.appendChild(el("div",null,d[f[1]]));c.appendChild(r);});
+var c=el("div","card");[["Local","s"],["Marca / modelo","m"],["Nº de série","r"],["Ano","y"],["Responsável","p"],["Estado","e"],["Situação","st"],["Compra","b"],["Garantia até","g"],["Preventiva","pv"],["Calibração","cl"],["Último serviço","u"]].forEach(function(f){if(!d[f[1]])return;var r=el("div","r");r.appendChild(el("span",null,f[0]));r.appendChild(el("div",null,d[f[1]]));c.appendChild(r);});
 m.appendChild(c);m.appendChild(el("p","f",nota));document.title=(d.c||"Equipamento")+" · Laticínio Coqueiros";}
 function semNet(){if(reserva)show(reserva,"Sem conexão com o cadastro agora. Mostrando os dados gravados na etiqueta em "+(reserva.t||"?")+".");else m.textContent="Não consegui buscar os dados do equipamento "+cod+". Verifique a internet e tente de novo.";}
 if(reserva)show(reserva,"Buscando os dados mais recentes…");else m.textContent="Buscando os dados de "+cod+"…";

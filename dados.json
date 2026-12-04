@@ -1,5 +1,5 @@
 {
- "atualizado": "03/12/2026 17:43",
+ "atualizado": "04/12/2026 08:48",
  "itens": {
   "VAC-01": {
    "a": "Fábrica",
@@ -8,6 +8,7 @@
    "s": "Expedição / Embalagem",
    "m": "Multivac Baseline P360",
    "r": "254233",
+   "y": "2018",
    "e": "Bom"
   },
   "VAC-02": {
@@ -17,6 +18,7 @@
    "s": "Expedição / Embalagem",
    "m": "Multivac Baseline P360",
    "r": "317683",
+   "y": "2021",
    "e": "Bom"
   },
   "VAC-03": {
@@ -26,6 +28,7 @@
    "s": "Expedição / Embalagem",
    "m": "Multivac Baseline P360",
    "r": "245668",
+   "y": "2017",
    "e": "Bom"
   },
   "VAC-04": {
@@ -35,6 +38,7 @@
    "s": "Expedição / Embalagem",
    "m": "Multivac P605",
    "r": "255739",
+   "y": "2019",
    "e": "Bom"
   }
  }

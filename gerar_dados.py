@@ -32,7 +32,7 @@ for it in IT:
     if not c: continue
     d={"a":AREAS.get(it.get("area"),""),"c":it.get("codigo"),"n":cut(it.get("nome"),60)}
     mm=" ".join(x for x in [it.get("marca"),it.get("modelo")] if x)
-    for k,v in (("s",cut(it.get("setor"),50)),("m",cut(mm,50)),("r",it.get("serie")),("p",it.get("responsavel")),("e",it.get("estado")),("st",STATUS.get(it.get("status"))),("b",br(it.get("compra"))),("g",br(it.get("garantia")))):
+    for k,v in (("s",cut(it.get("setor"),50)),("m",cut(mm,50)),("r",it.get("serie")),("y",str(it.get("ano") or "")),("p",it.get("responsavel")),("e",it.get("estado")),("st",STATUS.get(it.get("status"))),("b",br(it.get("compra"))),("g",br(it.get("garantia")))):
         if v: d[k]=v
     pm=num(it.get("prevMeses"))
     if pm:
