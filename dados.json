@@ -1,5 +1,5 @@
 {
- "atualizado": "05/12/2026 05:49",
+ "atualizado": "06/12/2026 05:49",
  "itens": {
   "ESC-01": {
    "a": "Escritório",
@@ -79,6 +79,32 @@
    "f": "fotos/IMP-04.jpg",
    "fid": "4c3b320e719635787ea8ecaac8fb6351"
   },
+  "IMP-05": {
+   "a": "Escritório",
+   "c": "IMP-05",
+   "n": "Impressora / scanner",
+   "st": "Em uso",
+   "stc": "ok",
+   "s": "Escritório",
+   "m": "Epson L3250",
+   "p": "Anelisa",
+   "e": "Bom",
+   "f": "fotos/IMP-05.jpg",
+   "fid": "f81740cc8a4b4c8ca5024e5d53aa7c59"
+  },
+  "IMP-06": {
+   "a": "Escritório",
+   "c": "IMP-06",
+   "n": "Impressora / scanner",
+   "st": "Em uso",
+   "stc": "ok",
+   "s": "Escritório",
+   "m": "Epson L3250",
+   "p": "Marcela",
+   "e": "Bom",
+   "f": "fotos/IMP-06.jpg",
+   "fid": "0f462e2d920b2013c510bf9a4d3cb566"
+  },
   "MON-01": {
    "a": "Escritório",
    "c": "MON-01",
@@ -132,6 +158,32 @@
    "f": "fotos/MON-04.jpg",
    "fid": "36c10303166f8b8f896ae4c786c80959"
   },
+  "MON-05": {
+   "a": "Escritório",
+   "c": "MON-05",
+   "n": "Monitor",
+   "st": "Em uso",
+   "stc": "ok",
+   "s": "Escritório",
+   "m": "AOC",
+   "p": "Anelisa",
+   "e": "Bom",
+   "f": "fotos/MON-05.jpg",
+   "fid": "69395097caf503ccf0ec209f6e52fc39"
+  },
+  "MON-06": {
+   "a": "Escritório",
+   "c": "MON-06",
+   "n": "Monitor",
+   "st": "Em uso",
+   "stc": "ok",
+   "s": "Escritório",
+   "m": "Samsung",
+   "p": "Marcela",
+   "e": "Bom",
+   "f": "fotos/MON-06.jpg",
+   "fid": "0d90e2ae32b62e200679147a3812035e"
+  },
   "PC-01": {
    "a": "Escritório",
    "c": "PC-01",
@@ -167,6 +219,141 @@
    "e": "Ruim",
    "f": "fotos/PC-03.jpg",
    "fid": "5d3fdc483f70e35b6376b92118130c11"
+  },
+  "PC-04": {
+   "a": "Escritório",
+   "c": "PC-04",
+   "n": "Computador",
+   "st": "Em uso",
+   "stc": "ok",
+   "p": "Anelisa",
+   "e": "Bom",
+   "f": "fotos/PC-04.jpg",
+   "fid": "d7ba0de37c6e37ef6ceb5c1886052ab5"
+  },
+  "PC-05": {
+   "a": "Escritório",
+   "c": "PC-05",
+   "n": "Computador",
+   "st": "Em uso",
+   "stc": "ok",
+   "s": "Escritório",
+   "p": "Marcela",
+   "e": "Bom",
+   "f": "fotos/PC-05.jpg",
+   "fid": "56b4f8101d6b07ecd223e70cd085047e"
+  },
+  "REDE-01": {
+   "a": "Escritório",
+   "c": "REDE-01",
+   "n": "Nobreak",
+   "st": "Em uso",
+   "stc": "ok",
+   "s": "Escritório",
+   "m": "Intelbras",
+   "p": "Anelisa",
+   "e": "Bom",
+   "f": "fotos/REDE-01.jpg",
+   "fid": "262b2f5c1d9f5f5dea098ddc2115c1b3"
+  },
+  "REDE-02": {
+   "a": "Escritório",
+   "c": "REDE-02",
+   "n": "Nobreak",
+   "st": "Em uso",
+   "stc": "ok",
+   "s": "Escritório",
+   "m": "Intelbras",
+   "p": "Marcela",
+   "e": "Bom",
+   "f": "fotos/REDE-02.jpg",
+   "fid": "96f937947708058bccadbc9595f1866b"
+  },
+  "REDE-03": {
+   "a": "Escritório",
+   "c": "REDE-03",
+   "n": "Roteador",
+   "st": "Em uso",
+   "stc": "ok",
+   "s": "Escritório",
+   "m": "Huawei",
+   "p": "Marcela",
+   "e": "Bom",
+   "f": "fotos/REDE-03.jpg",
+   "fid": "a501f3711750a613a9a54724d382590c"
+  },
+  "REDE-04": {
+   "a": "Escritório",
+   "c": "REDE-04",
+   "n": "Nobreak",
+   "st": "Em manutenção",
+   "stc": "warn",
+   "s": "Escritório",
+   "m": "Intelbras",
+   "e": "Ruim",
+   "f": "fotos/REDE-04.jpg",
+   "fid": "6e670953363e7c63fb27c31176052c84"
+  },
+  "REDE-05": {
+   "a": "Escritório",
+   "c": "REDE-05",
+   "n": "Nobreak",
+   "st": "Em uso",
+   "stc": "ok",
+   "s": "Escritório",
+   "m": "Intelbras",
+   "p": "Giseli",
+   "e": "Bom",
+   "f": "fotos/REDE-05.jpg",
+   "fid": "c5a8c32cb90af2a031828d9c64ff2063"
+  },
+  "REDE-06": {
+   "a": "Escritório",
+   "c": "REDE-06",
+   "n": "Nobreak",
+   "st": "Em uso",
+   "stc": "ok",
+   "s": "Área externa",
+   "m": "Intelbras",
+   "e": "Bom",
+   "f": "fotos/REDE-06.jpg",
+   "fid": "068fbf15ce8b07ac3f0b975d8c630ded"
+  },
+  "REDE-07": {
+   "a": "Escritório",
+   "c": "REDE-07",
+   "n": "Videoporteiro",
+   "st": "Em uso",
+   "stc": "ok",
+   "s": "Área externa",
+   "m": "Intelbras Allo",
+   "e": "Bom",
+   "f": "fotos/REDE-07.jpg",
+   "fid": "3db9f44ebffb1372576f6c97fdd51e26"
+  },
+  "UTL-01": {
+   "a": "Fábrica",
+   "c": "UTL-01",
+   "n": "Bomba pulverizadora",
+   "st": "Em uso",
+   "stc": "ok",
+   "s": "Escritório",
+   "m": "Branco Bbp45",
+   "e": "Bom",
+   "f": "fotos/UTL-01.jpg",
+   "fid": "6e14fa1826039ef2051285b731008b47"
+  },
+  "UTL-02": {
+   "a": "Fábrica",
+   "c": "UTL-02",
+   "n": "Bomba pulverizadora",
+   "st": "Em uso",
+   "stc": "ok",
+   "s": "Área externa",
+   "m": "Branco Bbp45",
+   "e": "Bom",
+   "f": "fotos/UTL-02.jpg",
+   "fid": "a6ef9c701fc9d34a822a302a473a1ef7"
   },
   "VAC-01": {
    "a": "Fábrica",
