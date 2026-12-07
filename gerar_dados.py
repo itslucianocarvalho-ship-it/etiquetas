@@ -21,7 +21,7 @@ except Exception: velho={}
 VI=velho.get("itens",{})
 AREAS={"fabrica":"Fábrica","escritorio":"Escritório"}
 STATUS={"uso":("Em uso","ok"),"reserva":("Parado / guardado","info"),"manutencao":("Em manutenção","warn"),"baixado":("Baixado","bad")}
-MT={"preventiva":"Preventiva","corretiva":"Conserto","calibracao":"Calibração","verificacao":"Verificação interna","limpeza":"Limpeza / formatação","troca":"Troca de peça","outro":"Outro"}
+MT={"preventiva":"Preventiva","oleo":"Troca de óleo","corretiva":"Conserto","calibracao":"Calibração","verificacao":"Verificação interna","limpeza":"Limpeza / formatação","troca":"Troca de peça","outro":"Outro"}
 br=lambda s: "/".join(reversed(s[:10].split("-"))) if s else ""
 def addm(s,n):
     y,m,d=map(int,s[:10].split("-")); t=m-1+n; y+=t//12; m=t%12+1
@@ -55,6 +55,11 @@ for it in IT:
         u=ultimo(it,["preventiva"],"prevUlt")
         if u: d["pv"]="a cada %d meses · última %s · próxima %s"%(pm,br(u),br(addm(u,pm))); d["pvp"]=addm(u,pm)
         else: d["pv"]="a cada %d meses · nunca registrada"%pm; d["pvp"]="sem"
+    om=num(it.get("oleoMeses"))
+    if om:
+        u=ultimo(it,["oleo","preventiva"],"oleoUlt")
+        if u: d["ol"]="a cada %d meses · última %s · próxima %s"%(om,br(u),br(addm(u,om))); d["olp"]=addm(u,om)
+        else: d["ol"]="a cada %d meses · nunca registrada"%om; d["olp"]="sem"
     cm=num(it.get("calMeses"))
     if cm or it.get("cat") in ("medicao","balanca","termometro"):
         cm=cm or 12; u=ultimo(it,["calibracao","verificacao"],"calUlt")
@@ -62,7 +67,7 @@ for it in IT:
         else: d["cl"]="não registrada"; d["clp"]="sem"
     H=sorted([m for m in MA if m.get("itemId")==it["_id"] and m.get("tipo")!="movimentacao"],key=lambda m:m.get("data",""),reverse=True)
     if H:
-        h=H[0]; d["u"]=br(h["data"])+" · "+MT.get(h.get("tipo"),h.get("tipo",""))+(" · "+cut(h.get("desc"),90) if h.get("desc") else "")
+        h=H[0]; d["u"]=br(h["data"])+" · "+MT.get(h.get("tipo"),h.get("tipo",""))+(" · "+cut(re.sub(r"\s*\(?R\$\s*[\d.,]+[^);]*\)?","",h.get("desc")).strip(" ;,"),90) if h.get("desc") else "")
     fid=foto1(it)
     if fid:
         dest=os.path.join(fotos_repo,c+".jpg")

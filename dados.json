@@ -1,5 +1,5 @@
 {
- "atualizado": "06/12/2026 05:49",
+ "atualizado": "07/12/2026 09:43",
  "itens": {
   "ESC-01": {
    "a": "Escritório",
@@ -365,7 +365,12 @@
    "m": "Multivac Baseline P360",
    "r": "254233",
    "y": "2018",
-   "e": "Bom"
+   "e": "Bom",
+   "pv": "a cada 6 meses · última 30/10/2026 · próxima 30/04/2027",
+   "pvp": "2027-04-30",
+   "ol": "a cada 3 meses · última 30/10/2026 · próxima 30/01/2027",
+   "olp": "2027-01-30",
+   "u": "30/10/2026 · Preventiva · Revisão geral: troca de óleo e das fitas de Teflon inferior e superior; troca de 1 amorte…"
   },
   "VAC-02": {
    "a": "Fábrica",
@@ -377,7 +382,12 @@
    "m": "Multivac Baseline P360",
    "r": "317683",
    "y": "2021",
-   "e": "Bom"
+   "e": "Bom",
+   "pv": "a cada 6 meses · última 30/10/2026 · próxima 30/04/2027",
+   "pvp": "2027-04-30",
+   "ol": "a cada 3 meses · última 30/10/2026 · próxima 30/01/2027",
+   "olp": "2027-01-30",
+   "u": "30/10/2026 · Preventiva · Revisão geral: troca de óleo e das fitas de Teflon inferior e superior; troca de 2 resist…"
   },
   "VAC-03": {
    "a": "Fábrica",
@@ -389,7 +399,12 @@
    "m": "Multivac Baseline P360",
    "r": "245668",
    "y": "2017",
-   "e": "Bom"
+   "e": "Bom",
+   "pv": "a cada 6 meses · última 30/10/2026 · próxima 30/04/2027",
+   "pvp": "2027-04-30",
+   "ol": "a cada 3 meses · última 30/10/2026 · próxima 30/01/2027",
+   "olp": "2027-01-30",
+   "u": "30/10/2026 · Preventiva · Revisão geral: troca de óleo e das fitas de Teflon inferior e superior; troca de 2 amorte…"
   },
   "VAC-04": {
    "a": "Fábrica",
@@ -401,7 +416,12 @@
    "m": "Multivac P605",
    "r": "255739",
    "y": "2019",
-   "e": "Bom"
+   "e": "Bom",
+   "pv": "a cada 6 meses · última 30/10/2026 · próxima 30/04/2027",
+   "pvp": "2027-04-30",
+   "ol": "a cada 3 meses · última 30/10/2026 · próxima 30/01/2027",
+   "olp": "2027-01-30",
+   "u": "30/10/2026 · Preventiva · Revisão geral: troca de óleo e das fitas de Teflon inferior e superior; troca do diafragm…"
   }
  }
 }

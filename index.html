@@ -32,7 +32,7 @@ function show(d,nota){m.innerHTML="";
   var t=el("div","tags");if(d.a)t.appendChild(el("span","pill",d.a));if(d.st)t.appendChild(el("span","pill "+(/^(ok|info|warn|bad)$/.test(d.stc||"")?d.stc:""),d.st));m.appendChild(t);
   m.appendChild(el("h1",null,d.c||""));m.appendChild(el("div","n",d.n||""));
   var c1=card(d,[["Local","s"],["Marca / modelo","m"],["Nº de série","r"],["Ano","y"],["Responsável","p"],["Estado","e"],["Voltagem / potência","v"]]);if(c1)m.appendChild(c1);
-  var c2=card(d,[["Preventiva","pv","pvp",15],["Calibração","cl","clp",30],["Último serviço","u"],["Garantia até","g"],["Compra","b"]]);if(c2){m.appendChild(el("h2","sec","Manutenção"));m.appendChild(c2);}
+  var c2=card(d,[["Preventiva","pv","pvp",15],["Troca de óleo","ol","olp",10],["Calibração","cl","clp",30],["Último serviço","u"],["Garantia até","g"],["Compra","b"]]);if(c2){m.appendChild(el("h2","sec","Manutenção"));m.appendChild(c2);}
   var c3=card(d,[["EPI para operar","epi"],["Limpeza / higienização","lp"],["Em caso de defeito, chamar","k"]]);if(c3){m.appendChild(el("h2","sec","Operação e segurança"));m.appendChild(c3);}
   m.appendChild(el("p","f",nota));document.title=(d.c||"Equipamento")+" · Laticínio Coqueiros";}
 function semNet(){if(reserva)show(reserva,"Sem conexão com o cadastro agora. Mostrando os dados gravados na etiqueta em "+(reserva.t||"?")+".");else m.textContent="Não consegui buscar os dados do equipamento "+cod+". Verifique a internet e tente de novo.";}
