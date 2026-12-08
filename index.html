@@ -5,7 +5,7 @@
 header{background:var(--s);border-bottom:4px solid var(--red);padding:16px}header div{max-width:560px;margin:0 auto;display:flex;gap:12px;align-items:center}header img{width:40px}
 header small{display:block;font-weight:800;font-size:12px;letter-spacing:.08em;color:var(--blue)}header b{font-size:20px;color:var(--blue)}
 main{max-width:560px;margin:0 auto;padding:18px 16px 40px}h1{font-size:34px;line-height:1.05;margin:0;color:var(--blue);letter-spacing:.02em}
-.n{font-size:19px;font-weight:600;margin:4px 0 14px}.card{background:var(--s);border:1px solid var(--li);border-radius:12px;padding:6px 14px}
+.n{font-size:19px;font-weight:600;margin:4px 0 14px}.n+.se{margin-top:-10px}.se{font-size:16px;color:var(--mu);margin:0 0 14px}.se b{color:inherit;font-weight:700}.card{background:var(--s);border:1px solid var(--li);border-radius:12px;padding:6px 14px}
 .r{display:grid;grid-template-columns:minmax(0,40%) minmax(0,1fr);gap:10px;padding:10px 0;border-bottom:1px solid var(--li)}.r:last-child{border:0}.r span{color:var(--mu);font-size:14px}
 .pill{display:inline-block;font-size:13px;font-weight:700;padding:3px 10px;border-radius:99px;background:var(--li);color:var(--mu);margin-bottom:12px}
 .pill.ok{background:#e3f4e8;color:#17663a}.pill.info{background:#e3effa;color:#0b5c99}.pill.warn{background:#fdf1d8;color:#8a5a00}.pill.bad{background:#fde4e3;color:#a3201c}
@@ -30,8 +30,8 @@ function card(d,L){var c=el("div","card"),k=0;L.forEach(function(f){if(!d[f[1]])
 function show(d,nota){m.innerHTML="";
   if(d.f&&/^fotos\/[A-Z0-9-]+\.jpg$/.test(d.f)){var im=el("img","foto");im.src=d.f+"?v="+(d.fid||"");im.alt="Foto de "+(d.c||"");im.onerror=function(){im.remove();};im.onclick=function(){var o=el("div","lbx"),g=el("img");g.src=im.src;g.alt=im.alt;o.appendChild(g);o.onclick=function(){o.remove();};document.body.appendChild(o);};m.appendChild(im);}
   var t=el("div","tags");if(d.a)t.appendChild(el("span","pill",d.a));if(d.st)t.appendChild(el("span","pill "+(/^(ok|info|warn|bad)$/.test(d.stc||"")?d.stc:""),d.st));m.appendChild(t);
-  m.appendChild(el("h1",null,d.c||""));m.appendChild(el("div","n",d.n||""));
-  var c1=card(d,[["Local","s"],["Marca / modelo","m"],["Nº de série","r"],["Ano","y"],["Responsável","p"],["Estado","e"],["Voltagem / potência","v"]]);if(c1)m.appendChild(c1);
+  m.appendChild(el("h1",null,d.c||""));m.appendChild(el("div","n",d.n||""));if(d.s){var se=el("div","se","Setor: ");se.appendChild(el("b",null,d.s));m.appendChild(se);}
+  var c1=card(d,[["Marca / modelo","m"],["Nº de série","r"],["Ano","y"],["Responsável","p"],["Estado","e"],["Voltagem / potência","v"]]);if(c1)m.appendChild(c1);
   var c2=card(d,[["Preventiva","pv","pvp",15],["Troca de óleo","ol","olp",10],["Calibração","cl","clp",30],["Último serviço","u"],["Garantia até","g"],["Compra","b"]]);if(c2){m.appendChild(el("h2","sec","Manutenção"));m.appendChild(c2);}
   var c3=card(d,[["EPI para operar","epi"],["Limpeza / higienização","lp"],["Em caso de defeito, chamar","k"]]);if(c3){m.appendChild(el("h2","sec","Operação e segurança"));m.appendChild(c3);}
   m.appendChild(el("p","f",nota));document.title=(d.c||"Equipamento")+" · Laticínio Coqueiros";}
