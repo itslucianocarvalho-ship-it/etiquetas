@@ -1,6 +1,45 @@
 {
- "atualizado": "07/12/2026 09:43",
+ "atualizado": "08/12/2026 05:48",
  "itens": {
+  "AR-01": {
+   "a": "Escritório",
+   "c": "AR-01",
+   "n": "Ar-condicionado",
+   "st": "Em uso",
+   "stc": "ok",
+   "s": "Escritório",
+   "m": "Midea Springer",
+   "p": "Giseli",
+   "e": "Bom",
+   "f": "fotos/AR-01.jpg",
+   "fid": "31f190300f67e3645dde2d02eb3a7e0a"
+  },
+  "AR-02": {
+   "a": "Escritório",
+   "c": "AR-02",
+   "n": "Ar-condicionado",
+   "st": "Em uso",
+   "stc": "ok",
+   "s": "Escritório",
+   "m": "Gree",
+   "p": "Luciano",
+   "e": "Bom",
+   "f": "fotos/AR-02.jpg",
+   "fid": "501e9950b9750697c2cc72cebe0dfce5"
+  },
+  "AR-03": {
+   "a": "Escritório",
+   "c": "AR-03",
+   "n": "Ar-condicionado",
+   "st": "Em uso",
+   "stc": "ok",
+   "s": "Escritório",
+   "m": "Gree",
+   "p": "Marcela",
+   "e": "Bom",
+   "f": "fotos/AR-03.jpg",
+   "fid": "dc60e58012ff3bf3c87e4b64ca3fb834"
+  },
   "ESC-01": {
    "a": "Escritório",
    "c": "ESC-01",
@@ -74,7 +113,7 @@
    "stc": "ok",
    "s": "Escritório",
    "m": "Epson L380",
-   "p": "Giseli",
+   "p": "Fiscalizacao",
    "e": "Bom",
    "f": "fotos/IMP-04.jpg",
    "fid": "4c3b320e719635787ea8ecaac8fb6351"
@@ -114,6 +153,7 @@
    "s": "Escritório",
    "m": "Samsung",
    "y": "2024",
+   "p": "Luciano",
    "e": "Bom",
    "f": "fotos/MON-01.jpg",
    "fid": "448a5f49fcf6ac2c4c10a6e401697d54"
@@ -153,7 +193,7 @@
    "stc": "ok",
    "s": "Escritório",
    "m": "LG",
-   "p": "Giseli",
+   "p": "Fiscalizacao",
    "e": "Bom",
    "f": "fotos/MON-04.jpg",
    "fid": "36c10303166f8b8f896ae4c786c80959"
@@ -215,7 +255,7 @@
    "st": "Em uso",
    "stc": "ok",
    "s": "Escritório",
-   "p": "Giseli",
+   "p": "Fiscalizacao",
    "e": "Ruim",
    "f": "fotos/PC-03.jpg",
    "fid": "5d3fdc483f70e35b6376b92118130c11"
@@ -226,6 +266,7 @@
    "n": "Computador",
    "st": "Em uso",
    "stc": "ok",
+   "s": "Escritório",
    "p": "Anelisa",
    "e": "Bom",
    "f": "fotos/PC-04.jpg",
@@ -313,8 +354,9 @@
    "n": "Nobreak",
    "st": "Em uso",
    "stc": "ok",
-   "s": "Área externa",
+   "s": "Escritório",
    "m": "Intelbras",
+   "p": "Luciano",
    "e": "Bom",
    "f": "fotos/REDE-06.jpg",
    "fid": "068fbf15ce8b07ac3f0b975d8c630ded"
@@ -327,6 +369,7 @@
    "stc": "ok",
    "s": "Área externa",
    "m": "Intelbras Allo",
+   "p": "Luciano",
    "e": "Bom",
    "f": "fotos/REDE-07.jpg",
    "fid": "3db9f44ebffb1372576f6c97fdd51e26"
