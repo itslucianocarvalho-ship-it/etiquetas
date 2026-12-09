@@ -1,5 +1,5 @@
 {
- "atualizado": "08/12/2026 05:48",
+ "atualizado": "09/12/2026 18:04",
  "itens": {
   "AR-01": {
    "a": "Escritório",
@@ -40,6 +40,62 @@
    "f": "fotos/AR-03.jpg",
    "fid": "dc60e58012ff3bf3c87e4b64ca3fb834"
   },
+  "BAL-01": {
+   "a": "Fábrica",
+   "c": "BAL-01",
+   "n": "Balmak",
+   "st": "Em uso",
+   "stc": "ok",
+   "s": "Expedição / Embalagem",
+   "m": "Balmak",
+   "e": "Bom",
+   "cl": "não registrada",
+   "clp": "sem",
+   "f": "fotos/BAL-01.jpg",
+   "fid": "83641220b9729573ee13f09052027974"
+  },
+  "BAL-02": {
+   "a": "Fábrica",
+   "c": "BAL-02",
+   "n": "Balança",
+   "st": "Em uso",
+   "stc": "ok",
+   "s": "Expedição / Embalagem",
+   "m": "Elgin",
+   "e": "Bom",
+   "cl": "não registrada",
+   "clp": "sem",
+   "f": "fotos/BAL-02.jpg",
+   "fid": "61926fcfb49ac78a5576301d54cc609e"
+  },
+  "BAL-03": {
+   "a": "Fábrica",
+   "c": "BAL-03",
+   "n": "Balança",
+   "st": "Em uso",
+   "stc": "ok",
+   "s": "Expedição / Embalagem",
+   "m": "Elgin",
+   "e": "Bom",
+   "cl": "não registrada",
+   "clp": "sem",
+   "f": "fotos/BAL-03.jpg",
+   "fid": "3cd08b2c86f001373bf5b26afbff6a33"
+  },
+  "BAL-04": {
+   "a": "Fábrica",
+   "c": "BAL-04",
+   "n": "Balança",
+   "st": "Em uso",
+   "stc": "ok",
+   "s": "Expedição / Embalagem",
+   "m": "Elgin",
+   "e": "Bom",
+   "cl": "não registrada",
+   "clp": "sem",
+   "f": "fotos/BAL-04.jpg",
+   "fid": "845f5c13e3f04853329c18c03c3a39b4"
+  },
   "ESC-01": {
    "a": "Escritório",
    "c": "ESC-01",
@@ -65,6 +121,64 @@
    "e": "Bom",
    "f": "fotos/ESC-02.jpg",
    "fid": "9e7d51af968c0f08e1f75cb5a88f3073"
+  },
+  "FAB-01": {
+   "a": "Fábrica",
+   "c": "FAB-01",
+   "n": "Notebook",
+   "st": "Em uso",
+   "stc": "ok",
+   "s": "Laboratório",
+   "m": "Positivo",
+   "e": "Bom",
+   "f": "fotos/FAB-01.jpg",
+   "fid": "1aaf52952d40813498e8787b44eed732"
+  },
+  "FAB-02": {
+   "a": "Fábrica",
+   "c": "FAB-02",
+   "n": "Celular",
+   "st": "Em uso",
+   "stc": "ok",
+   "s": "Recepção do leite",
+   "m": "LG",
+   "e": "Bom",
+   "f": "fotos/FAB-02.jpg",
+   "fid": "2d0f80e63355f9dbf0cc1c1873cb576b"
+  },
+  "FAB-03": {
+   "a": "Fábrica",
+   "c": "FAB-03",
+   "n": "Celular",
+   "st": "Em uso",
+   "stc": "ok",
+   "s": "Recepção do leite",
+   "m": "Samsung",
+   "e": "Bom",
+   "f": "fotos/FAB-03.jpg",
+   "fid": "7dc132b5ab04f8aafa321d29c48ef641"
+  },
+  "FAB-04": {
+   "a": "Fábrica",
+   "c": "FAB-04",
+   "n": "Ar-condicionado",
+   "st": "Em uso",
+   "stc": "ok",
+   "s": "Laboratório",
+   "m": "Gree",
+   "e": "Bom"
+  },
+  "FAB-05": {
+   "a": "Fábrica",
+   "c": "FAB-05",
+   "n": "Datador",
+   "st": "Em uso",
+   "stc": "ok",
+   "s": "Expedição / Embalagem",
+   "m": "Protemon",
+   "e": "Bom",
+   "f": "fotos/FAB-05.jpg",
+   "fid": "318062aa967488f07bec379b5bb4bf23"
   },
   "IMP-01": {
    "a": "Escritório",
@@ -143,6 +257,62 @@
    "e": "Bom",
    "f": "fotos/IMP-06.jpg",
    "fid": "0f462e2d920b2013c510bf9a4d3cb566"
+  },
+  "MED-01": {
+   "a": "Fábrica",
+   "c": "MED-01",
+   "n": "Centrífuga",
+   "st": "Em uso",
+   "stc": "ok",
+   "s": "Laboratório",
+   "m": "Cap-Lab",
+   "e": "Bom",
+   "cl": "não registrada",
+   "clp": "sem",
+   "f": "fotos/MED-01.jpg",
+   "fid": "bdd9e44ac20374fc4c4807cb8a5093fe"
+  },
+  "MED-02": {
+   "a": "Fábrica",
+   "c": "MED-02",
+   "n": "Outro instrumento de medição",
+   "st": "Em uso",
+   "stc": "ok",
+   "s": "Laboratório",
+   "m": "Cap-Lab",
+   "e": "Bom",
+   "cl": "não registrada",
+   "clp": "sem",
+   "f": "fotos/MED-02.jpg",
+   "fid": "a2475a36a90a5628b31b6cdd64f485e5"
+  },
+  "MED-03": {
+   "a": "Fábrica",
+   "c": "MED-03",
+   "n": "Antibiótico",
+   "st": "Em uso",
+   "stc": "ok",
+   "s": "Laboratório",
+   "m": "Cap-Lab",
+   "e": "Bom",
+   "cl": "não registrada",
+   "clp": "sem",
+   "f": "fotos/MED-03.jpg",
+   "fid": "45649117e04e60cb0a427801b93af0b3"
+  },
+  "MED-04": {
+   "a": "Fábrica",
+   "c": "MED-04",
+   "n": "Crioscopio",
+   "st": "Em uso",
+   "stc": "ok",
+   "s": "Laboratório",
+   "m": "Milklab",
+   "e": "Bom",
+   "cl": "não registrada",
+   "clp": "sem",
+   "f": "fotos/MED-04.jpg",
+   "fid": "970a3be14274b886b7d59bc7a03eb1e8"
   },
   "MON-01": {
    "a": "Escritório",
@@ -374,6 +544,72 @@
    "f": "fotos/REDE-07.jpg",
    "fid": "3db9f44ebffb1372576f6c97fdd51e26"
   },
+  "REF-01": {
+   "a": "Fábrica",
+   "c": "REF-01",
+   "n": "Frigobar",
+   "st": "Em uso",
+   "stc": "ok",
+   "m": "Philco",
+   "e": "Bom",
+   "f": "fotos/REF-01.jpg",
+   "fid": "6e50695f67bd9ba3a9dc7f7ec11529c0"
+  },
+  "REF-02": {
+   "a": "Fábrica",
+   "c": "REF-02",
+   "n": "Refrigeração",
+   "st": "Em uso",
+   "stc": "ok",
+   "s": "Câmaras refrigeradas",
+   "e": "Bom",
+   "f": "fotos/REF-02.jpg",
+   "fid": "a7d94e7897cd2d67996d47741403033c"
+  },
+  "REF-03": {
+   "a": "Fábrica",
+   "c": "REF-03",
+   "n": "Refrigeração",
+   "st": "Em uso",
+   "stc": "ok",
+   "s": "Câmaras refrigeradas",
+   "e": "Bom",
+   "f": "fotos/REF-03.jpg",
+   "fid": "4f5df098008e4e011f6b9ad5331cf496"
+  },
+  "REF-04": {
+   "a": "Fábrica",
+   "c": "REF-04",
+   "n": "Refrigeração",
+   "st": "Em uso",
+   "stc": "ok",
+   "s": "Câmaras refrigeradas",
+   "e": "Bom",
+   "f": "fotos/REF-04.jpg",
+   "fid": "05c833640869ea2b16da9e53c13266dc"
+  },
+  "REF-05": {
+   "a": "Fábrica",
+   "c": "REF-05",
+   "n": "Refrigeração",
+   "st": "Em uso",
+   "stc": "ok",
+   "s": "Câmaras refrigeradas",
+   "e": "Bom",
+   "f": "fotos/REF-05.jpg",
+   "fid": "f7be62da8a0747835e61342562199a3d"
+  },
+  "REF-06": {
+   "a": "Fábrica",
+   "c": "REF-06",
+   "n": "Refrigeração",
+   "st": "Em uso",
+   "stc": "ok",
+   "s": "Câmaras refrigeradas",
+   "e": "Bom",
+   "f": "fotos/REF-06.jpg",
+   "fid": "b1b8664a185cd540225c62d8b3a8eb6c"
+  },
   "UTL-01": {
    "a": "Fábrica",
    "c": "UTL-01",
@@ -413,7 +649,9 @@
    "pvp": "2027-04-30",
    "ol": "a cada 3 meses · última 30/10/2026 · próxima 30/01/2027",
    "olp": "2027-01-30",
-   "u": "30/10/2026 · Preventiva · Revisão geral: troca de óleo e das fitas de Teflon inferior e superior; troca de 1 amorte…"
+   "u": "30/10/2026 · Preventiva · Revisão geral: troca de óleo e das fitas de Teflon inferior e superior; troca de 1 amorte…",
+   "f": "fotos/VAC-01.jpg",
+   "fid": "f1e2fde7d46f57e9686c4152f83b418e"
   },
   "VAC-02": {
    "a": "Fábrica",
@@ -430,7 +668,9 @@
    "pvp": "2027-04-30",
    "ol": "a cada 3 meses · última 30/10/2026 · próxima 30/01/2027",
    "olp": "2027-01-30",
-   "u": "30/10/2026 · Preventiva · Revisão geral: troca de óleo e das fitas de Teflon inferior e superior; troca de 2 resist…"
+   "u": "30/10/2026 · Preventiva · Revisão geral: troca de óleo e das fitas de Teflon inferior e superior; troca de 2 resist…",
+   "f": "fotos/VAC-02.jpg",
+   "fid": "7d96e88e59fbdff89c4df27c4bbba154"
   },
   "VAC-03": {
    "a": "Fábrica",
@@ -447,7 +687,9 @@
    "pvp": "2027-04-30",
    "ol": "a cada 3 meses · última 30/10/2026 · próxima 30/01/2027",
    "olp": "2027-01-30",
-   "u": "30/10/2026 · Preventiva · Revisão geral: troca de óleo e das fitas de Teflon inferior e superior; troca de 2 amorte…"
+   "u": "30/10/2026 · Preventiva · Revisão geral: troca de óleo e das fitas de Teflon inferior e superior; troca de 2 amorte…",
+   "f": "fotos/VAC-03.jpg",
+   "fid": "adf4827c5aed5b6763a2aeaf54b3abde"
   },
   "VAC-04": {
    "a": "Fábrica",
@@ -464,7 +706,9 @@
    "pvp": "2027-04-30",
    "ol": "a cada 3 meses · última 30/10/2026 · próxima 30/01/2027",
    "olp": "2027-01-30",
-   "u": "30/10/2026 · Preventiva · Revisão geral: troca de óleo e das fitas de Teflon inferior e superior; troca do diafragm…"
+   "u": "30/10/2026 · Preventiva · Revisão geral: troca de óleo e das fitas de Teflon inferior e superior; troca do diafragm…",
+   "f": "fotos/VAC-04.jpg",
+   "fid": "b06bb1b37a0b0288f31022b33cae01f7"
   }
  }
 }
